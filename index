@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laboratório de Reflexão | Ednelson Machava</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root { --bg: #ffffff; --text: #1a1a1a; --border: #e0e0e0; --accent: #0070f3; }
+        body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; margin: 0; padding: 60px 20px; }
+        .wrapper { max-width: 600px; margin: 0 auto; }
+        header { margin-bottom: 80px; }
+        h1 { font-size: 1.2rem; font-weight: 600; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 10px; }
+        .question-card { margin-bottom: 60px; }
+        .question-card p { font-size: 1.1rem; margin-bottom: 25px; color: #444; }
+        .option { display: block; padding: 18px; border: 1px solid var(--border); margin-bottom: 12px; cursor: pointer; transition: all 0.2s ease; border-radius: 8px; }
+        .option:hover { border-color: var(--text); background: #fcfcfc; }
+        input[type="radio"] { margin-right: 15px; }
+        button { background: var(--text); color: white; border: none; padding: 20px; width: 100%; font-size: 1rem; border-radius: 8px; cursor: pointer; margin-top: 20px; font-weight: 600; }
+        button:hover { opacity: 0.9; }
+    </style>
+</head>
+<body>
+
+<div class="wrapper">
+    <header>
+        <h1>Laboratório de Reflexão</h1>
+        <p>Um exercício de honestidade intelectual.</p>
+    </header>
+
+    <form id="reflexaoForm">
+        <!-- Q1 -->
+        <div class="question-card">
+            <p>1. Se Deus, fora do tempo, já testemunha o teu último suspiro enquanto tu apenas começas a tua jornada, a tua vida é a descoberta de um caminho ou a execução de uma sentença?</p>
+            <label class="option"><input type="radio" name="q1" value="A"> A execução de um desígnio perfeito</label>
+            <label class="option"><input type="radio" name="q1" value="B"> A criação espontânea de um caminho livre</label>
+            <label class="option"><input type="radio" name="q1" value="C"> A ilusão de que existe uma diferença entre ambas</label>
+        </div>
+
+        <!-- Q2 -->
+        <div class="question-card">
+            <p>2. Se o mal existe como um oposto necessário para validar o bem, a bondade de Deus é absoluta ou Ele é um autor que precisa do caos para que o seu roteiro tenha valor?</p>
+            <label class="option"><input type="radio" name="q2" value="A"> O mal é uma falha humana, não uma necessidade divina</label>
+            <label class="option"><input type="radio" name="q2" value="B"> O mal é a ferramenta de contraste da criação</label>
+            <label class="option"><input type="radio" name="q2" value="C"> O conceito de 'bondade' é humano demais para definir o infinito</label>
+        </div>
+
+        <!-- Q3 -->
+        <div class="question-card">
+            <p>3. Se a imortalidade nos fosse concedida hoje, ela seria o cumprimento de um desejo ou a destruição do valor que atribuímos a cada segundo vivido?</p>
+            <label class="option"><input type="radio" name="q3" value="A"> O valor reside na eternidade</label>
+            <label class="option"><input type="radio" name="q3" value="B"> O valor reside na urgência do fim</label>
+            <label class="option"><input type="radio" name="q3" value="C"> A imortalidade tornaria o tempo uma moeda sem valor</label>
+        </div>
+
+        <!-- Q4 -->
+        <div class="question-card">
+            <p>4. Somos o propósito do universo, ou a nossa existência é apenas um ruído estatístico num cosmos que não exige a nossa presença para continuar existindo?</p>
+            <label class="option"><input type="radio" name="q4" value="A"> Somos a consciência do universo</label>
+            <label class="option"><input type="radio" name="q4" value="B"> Somos um acidente biológico sem fim superior</label>
+            <label class="option"><input type="radio" name="q4" value="C"> A nossa busca por propósito é a prova da nossa insignificância</label>
+        </div>
+
+        <!-- Q5 -->
+        <div class="question-card">
+            <p>5. Se questionar não é o oposto da fé, mas o caminho para ela, a dúvida é uma falha do crente ou a evidência da sua honestidade intelectual?</p>
+            <label class="option"><input type="radio" name="q5" value="A"> A dúvida é o início da maturidade espiritual</label>
+            <label class="option"><input type="radio" name="q5" value="B"> A dúvida é um teste que deve ser superado pela crença</label>
+            <label class="option"><input type="radio" name="q5" value="C"> A dúvida é a própria essência da busca pela verdade</label>
+        </div>
+
+        <button type="button" onclick="alert('Reflexão registrada. O pensamento é a chave.')">Submeter Reflexões</button>
+    </form>
+</div>
+
+</body>
+</html>
